@@ -1,0 +1,14 @@
+{
+  "name": "Platen",
+  "short_name": "Platen",
+  "description": "A quiet place to write screenplays in plain Fountain files.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#14291f",
+  "theme_color": "#14291f",
+  "icons": [
+    {"src": "icon-180.png", "sizes": "180x180", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
